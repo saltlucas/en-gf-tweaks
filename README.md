@@ -2,7 +2,7 @@
 
 Shared Gravity Forms fixes for the application forms, moved out of the Educated Nannies theme's `functions.php` so every site runs the same code:
 
-- Turns off the GP Advanced Save & Continue "save your progress?" prompt (`gpasc_visitor_prompt_enabled`). EN Application Resume needs this, or visitors who decline get no resume email.
+- Turns off the GP Advanced Save & Continue "save your progress?" prompt on every form (`gpasc_visitor_prompt_enabled`). Advanced Save & Continue has no setting for this, only the filter. EN Application Resume also turns it off on its own forms, so this is a site-wide preference for other auto-save forms.
 - Conversational Forms fix: re-syncs the Next button after conditional logic changes. Verified against Gravity Forms 3.2.3.1 / Conversational Forms 1.8.0; re-check after updates.
 - US state names as two-letter abbreviations in address fields.
 - Deletes Gravity Forms uploads older than 5 days (gives Zapier time to copy them to Google Drive first).
